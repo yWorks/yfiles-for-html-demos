@@ -10,7 +10,7 @@
   "dependencies": {
     "@y/websocket-server": "^0.1.1",
     "cross-env": "^10.1.0",
-    "ws": "^8.21.3",
+    "ws": "^8.23.1",
     "y-websocket": "^3.1.0",
     "yjs": "^13.6.33",
     "tsx": "^4.23.15"
