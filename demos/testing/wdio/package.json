@@ -9,8 +9,8 @@
     "test": "wdio run ./wdio.conf.ts"
   },
   "devDependencies": {
-    "@wdio/cli": "^9.31.9",
-    "@wdio/local-runner": "^9.31.9",
+    "@wdio/cli": "^10.2.0",
+    "@wdio/local-runner": "^10.2.0",
     "@wdio/mocha-framework": "^9.31.9",
     "@wdio/spec-reporter": "^9.31.2"
   },
